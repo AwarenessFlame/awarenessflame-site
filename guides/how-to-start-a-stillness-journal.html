@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Start a Stillness Journal (and Actually Keep Going) · Awareness Flame</title>
+<meta name="description" content="A calm, simple way to start journaling: five minutes, one question, no pressure to write well. Plus what to do on the days you skip.">
+<meta property="og:title" content="How to Start a Stillness Journal (and Actually Keep Going) · Awareness Flame">
+<meta property="og:description" content="A calm, simple way to start journaling: five minutes, one question, no pressure to write well. Plus what to do on the days you skip.">
+<meta property="og:image" content="https://awarenessflame.com/img/logo-og.jpg">
+<meta property="og:url" content="https://awarenessflame.com/guides/how-to-start-a-stillness-journal">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0b0e1e">
+<link rel="canonical" href="https://awarenessflame.com/guides/how-to-start-a-stillness-journal">
+<link rel="icon" href="/img/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --night: #0b0e1e; --gold: #e0a84a; --gold-soft: #c99a52; --ivory: #efe8d8; --muted: #a8a3b8; --line: rgba(224,168,74,.25); --card: rgba(255,255,255,.03); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(ellipse at 50% 0%, #1b2150 0%, var(--night) 60%) fixed, var(--night); color: var(--ivory); font: 17px/1.7 Inter, system-ui, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  nav .brand { font-family: "Cormorant Garamond", serif; font-size: 22px; color: var(--gold); text-decoration: none; letter-spacing: .04em; }
+  nav .links a { margin-left: 20px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav .links a:hover { color: var(--gold); }
+  .prose { max-width: 680px; margin: 0 auto; }
+  .crumbs { font-size: 14px; color: var(--gold-soft); margin: 10px 0 0; }
+  .crumbs a { text-decoration: none; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.1; font-size: clamp(38px, 6vw, 56px); margin: 10px 0 10px; text-wrap: balance; }
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 26px; }
+  h2 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: clamp(26px, 4vw, 32px); margin: 38px 0 8px; color: var(--gold); }
+  h3 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 23px; margin: 24px 0 6px; }
+  p, li { color: #d6d1e2; margin-bottom: 12px; }
+  ul, ol { padding-left: 22px; margin-bottom: 12px; }
+  .prose a { color: var(--gold); }
+  .small { font-size: 14px; color: var(--muted); }
+  .note { border-left: 2px solid var(--gold); padding: 4px 0 4px 16px; font-size: 14px; color: var(--muted); margin: 14px 0 22px; }
+  .box { margin: 48px 0 10px; padding: 26px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+  .box h2 { margin-top: 0; }
+  .ours { border-color: var(--gold); background: radial-gradient(ellipse at 50% 0%, rgba(224,168,74,.10), transparent 70%); }
+  .tag { display: inline-block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--night); background: var(--gold); border-radius: 999px; padding: 2px 10px; margin-bottom: 10px; }
+  .picks { list-style: none; padding: 0; }
+  .picks li { border-top: 1px solid var(--line); padding: 14px 0 4px; }
+  .picks li:first-child { border-top: 0; padding-top: 0; }
+  .picks b { color: var(--ivory); font-weight: 500; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 500; transition: .25s; margin: 6px 6px 6px 0; }
+  .prose .btn.gold, .btn.gold { background: var(--gold); color: var(--night); }
+  .btn.gold:hover { background: #f0bd63; box-shadow: 0 0 30px rgba(224,168,74,.45); }
+  .prose .btn.ghost, .btn.ghost { border: 1px solid var(--line); color: var(--ivory); }
+  .btn.ghost:hover { border-color: var(--gold); }
+  .faq h3 { font-size: 21px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; margin: 28px 0; }
+  .card { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; transition: .2s; }
+  .card:hover { border-color: var(--gold); }
+  .card h3 { margin: 0 0 6px; color: var(--gold); }
+  .card p { font-size: 15px; color: var(--muted); margin: 0; }
+  .more { margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 10px; }
+  footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 36px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
+  @media (max-width: 600px) { nav .links a:not(:last-child) { display: none; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to start a stillness journal, and keep going", "description": "A calm, simple way to start journaling: five minutes, one question, no pressure to write well. Plus what to do on the days you skip.", "dateModified": "2026-12-16", "mainEntityOfPage": "https://awarenessflame.com/guides/how-to-start-a-stillness-journal", "image": "https://awarenessflame.com/img/logo-og.jpg", "author": {"@type": "Organization", "name": "Awareness Flame"}, "publisher": {"@type": "Organization", "name": "Awareness Flame"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long should I journal each day?", "acceptedAnswer": {"@type": "Answer", "text": "Five minutes is enough. One honest sentence on a busy day still counts."}}, {"@type": "Question", "name": "Morning or evening?", "acceptedAnswer": {"@type": "Answer", "text": "Whichever moment you can protect. Many people like evening for letting go and morning for setting a calm tone."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/what-i-use">What I use</a><a href="/guides/">Guides</a></div></nav>
+  <article class="prose">
+    <p class="crumbs"><a href="/guides/">Guides</a></p>
+    <h1>How to start a stillness journal, and keep going</h1>
+    <p class="updated">6 min read · updated 2026-12-16</p>
+    <p class="note">Some links on this page are affiliate links. If you buy through them, Awareness Flame earns a small commission at no extra cost to you. As an Amazon Associate, I earn from qualifying purchases.</p>
+
+<p>Most journals die in the second week. Not because people are lazy, but because the page asks too much: a full entry, deep insight, neat handwriting. A stillness journal asks for almost nothing. That is why it lasts.</p>
+<h2>What a stillness journal is</h2>
+<p>It is not a diary of everything that happened. It is a short pause on paper. You sit, you breathe, you answer one small question, and you stop. Five minutes is plenty. On a busy day, one sentence is plenty.</p>
+<h2>Start with three things</h2>
+<ol>
+<li><strong>A fixed moment.</strong> Tie it to something you already do: the first coffee, the moment you get into bed. A habit grows best on an old habit.</li>
+<li><strong>One question.</strong> For example: <em>What is here right now?</em> or <em>What do I want to let go of today?</em> Write the first honest answer, not the clever one.</li>
+<li><strong>A small ending.</strong> Close the notebook, take one slow breath, done. Ending on purpose makes it easier to come back.</li>
+</ol>
+<h2>Ten questions for your first two weeks</h2>
+<ul>
+<li>What do I notice in my body right now?</li>
+<li>What took most of my attention today?</li>
+<li>What was one quiet moment I almost missed?</li>
+<li>What am I carrying that is not mine to carry?</li>
+<li>What would "enough" look like today?</li>
+<li>Where did I rush, and what was underneath it?</li>
+<li>What sound can I hear when I stop?</li>
+<li>What is one thing I can do slower tomorrow?</li>
+<li>What am I grateful for that cost nothing?</li>
+<li>What is still glowing from today?</li>
+</ul>
+<h2>When you skip a day</h2>
+<p>You will. Do not write an apology, do not "catch up". Just open the page and answer today's question. A stillness practice that punishes you for missing it is not stillness any more.</p>
+<h2>Paper or phone?</h2>
+<p>Paper, if you can. Writing by hand is slower, and slow is the point. It also keeps you away from the screen that pulls you into everything else. Any cheap <a href="https://www.amazon.com/s?k=plain+lined+notebook+a5&amp;tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">plain notebook</a> works; you do not need a beautiful one to start.</p>
+<h2>How you will know it is working</h2>
+<p>Not by big insights. You will notice that you pause a little earlier in a hard conversation, or that you hear the rain before you reach for your phone. That is the practice doing its work, quietly.</p>
+
+    <aside class="box ours">
+      <span class="tag">Ours</span>
+      <h2>90-Day Stillness Journal</h2>
+      <p>Five quiet minutes a day: one short question, an awareness check and one small step, for ninety days.</p>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HPBDYNX2?tag=awarenessfl07-20" target="_blank" rel="noopener">See the paperback</a>
+      <a class="btn ghost" href="/journals">All journals</a>
+    </aside>
+
+    <aside class="box">
+      <h2>Small things that help</h2>
+      <ul class="picks"><li><b>A pen that glides</b><br>A smooth gel pen makes the first line easier. Small thing, real difference. <a href="https://www.amazon.com/s?k=smooth+gel+pens+black+fine&amp;tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See options →</a></li><li><b>One small candle</b><br>Light it when you open the page, blow it out when you close it. A tiny ritual. <a href="https://www.amazon.com/s?k=unscented+beeswax+candles&amp;tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See options →</a></li><li><b>A cosy throw</b><br>For the evening page on the sofa. Warmth helps you stay. <a href="https://www.amazon.com/s?k=cotton+throw+blanket&amp;tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See options →</a></li></ul>
+      <p class="small">Links go to Amazon searches so you can compare prices and reviews. <a href="/what-i-use">Everything I use</a></p>
+    </aside>
+
+    <section class="faq"><h2>Questions</h2><h3>How long should I journal each day?</h3><p>Five minutes is enough. One honest sentence on a busy day still counts.</p><h3>Morning or evening?</h3><p>Whichever moment you can protect. Many people like evening for letting go and morning for setting a calm tone.</p></section>
+
+    <aside class="box">
+      <h2>Start free</h2>
+      <p>Seven quiet questions for the year ahead, to print at home. Free, no strings.</p>
+      <a class="btn ghost" href="/calm-2027">Get the Calm 2027 mini journal</a>
+    </aside>
+    <nav class="more"><h2>Keep reading</h2><ul><li><a href="/guides/journal-prompts-for-grief">Journal prompts for grief: gentle questions for hard days</a></li><li><a href="/guides/how-to-say-no-without-guilt">How to say no without guilt: a gentle journaling practice</a></li><li><a href="/guides/inner-child-journaling-for-beginners">Inner child journaling for beginners</a></li><li><a href="/guides/five-minute-calm-body-reset">A 5-minute calm body reset you can do anywhere</a></li><li><a href="/guides/stop-overthinking-waiting-for-a-reply">How to stop overthinking while you wait for a reply</a></li><li><a href="/guides/gifts-for-someone-who-is-grieving">Gifts for someone who is grieving</a></li><li><a href="/guides/gifts-for-someone-who-needs-to-slow-down">Gifts for someone who needs to slow down</a></li></ul></nav>
+  </article>
+  <footer>
+    <p><a href="/guides/">Guides</a> · <a href="/what-i-use">What I use</a> · <a href="/journals">Paperback journals</a> · <a href="/calm-2027">Free Calm 2027 journal</a></p>
+    <p>Keep Your Inner Fire Burning. · Awareness Flame</p>
+    <p style="margin-top:10px;font-size:12px">The practices here are for everyday calm and reflection. They are not therapy or medical advice.</p>
+  </footer>
+</div>
+</body>
+</html>
