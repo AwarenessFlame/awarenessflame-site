@@ -151,6 +151,13 @@
     .btn.ghost { margin: 12px 0 0; }
     section { padding: 60px 0; }
   }
+  .note { max-width: 720px; margin: 10px auto 40px; padding: 34px 38px; border: 1px solid var(--line); border-radius: 14px; background: rgba(20,26,58,.55); }
+  .note h2 { font-size: clamp(28px, 4vw, 36px); margin: 0 0 16px; color: var(--gold); }
+  .note p { color: var(--ivory); opacity: .9; margin: 0 0 14px; line-height: 1.7; }
+  .note .lesson { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 22px; color: var(--gold); opacity: 1; }
+  .note .sign { margin-top: 20px; color: var(--gold-soft); }
+  .note .sign strong { color: var(--gold); font-family: "Cormorant Garamond", serif; font-size: 22px; font-weight: 600; }
+  @media (max-width: 760px) { .note { padding: 24px 20px; margin: 0 0 30px; } }
   @media (prefers-reduced-motion: reduce) { .hero img { animation: none; } html { scroll-behavior: auto; } }
 </style>
 </head>
@@ -168,6 +175,16 @@
       <a href="#journals">Journals</a>
     </div>
   </nav>
+
+  <aside class="note" id="personal-note" aria-label="A personal note">
+    <h2>A personal note from me</h2>
+    <p>A few years ago I followed a year-long training as a spiritual process guide. For a whole year I worked on my own inner process: the old pain, the stories I believed about myself, birth and loss, the parts of me I had long forgotten. Then I learned how to gently guide others through theirs.</p>
+    <p class="lesson">The biggest lesson was simple: you can’t skip the inner work, but you can make it lighter by giving it words.</p>
+    <p>That’s why I write. Almost every day I sit with a notebook and a candle and ask myself honest questions. Often the answers surprise me. Writing showed me where I come from, what I’m still carrying, and where my life wants to go. Again and again, it has been the quietest teacher I know.</p>
+    <p>Every Awareness Flame journal grew out of that practice. The prompts are the kind of questions that helped me. They are not meant to fix you. They give you a calm place to meet yourself, one page at a time.</p>
+    <p>If you’re holding one of these journals, I hope it becomes your small flame too.</p>
+    <p class="sign">With warmth,<br><strong>Danny Hartman</strong></p>
+  </aside>
 
   <header class="hero">
     <div>
