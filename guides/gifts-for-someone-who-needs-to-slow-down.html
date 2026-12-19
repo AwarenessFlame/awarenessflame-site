@@ -56,17 +56,21 @@
   .card:hover { border-color: var(--gold); }
   .card h3 { margin: 0 0 6px; color: var(--gold); }
   .card p { font-size: 15px; color: var(--muted); margin: 0; }
-  .more { margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .more { display: block; margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 10px; }
   footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 36px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
   footer a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
-  @media (max-width: 600px) { nav .links a:not(:last-child) { display: none; } }
+  @media (max-width: 600px) {
+    .wrap > nav { flex-direction: column; gap: 8px; padding: 16px 0 12px; }
+    nav .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; }
+    nav .links a { margin: 0; padding: 7px 0; }
+  }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gifts for someone who needs to slow down", "description": "Calm gift ideas for the busy, tired or burnt-out person in your life: small things that invite rest, quiet evenings and fewer screens.", "dateModified": "2026-12-16", "mainEntityOfPage": "https://awarenessflame.com/guides/gifts-for-someone-who-needs-to-slow-down", "image": "https://awarenessflame.com/img/logo-og.jpg", "author": {"@type": "Organization", "name": "Awareness Flame"}, "publisher": {"@type": "Organization", "name": "Awareness Flame"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do you give someone who is always busy?", "acceptedAnswer": {"@type": "Answer", "text": "Something small that invites rest or fewer screens, such as an analog alarm clock, a candle or a short daily journal."}}, {"@type": "Question", "name": "Is a meditation gift a good idea?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if it is simple and pressure-free. A cushion or a short journal invites practice without making it feel like homework."}}]}</script>
 </head>
 <body>
 <div class="wrap">
-  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/what-i-use">What I use</a><a href="/guides/">Guides</a></div></nav>
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/guides/">Guides</a><a href="/calm-2027">Free gift</a><a href="/what-i-use">What I use</a></div></nav>
   <article class="prose">
     <p class="crumbs"><a href="/guides/">Guides</a></p>
     <h1>Gifts for someone who needs to slow down</h1>
@@ -79,7 +83,7 @@
       <span class="tag">Ours</span>
       <h2>90-Day Stillness Journal</h2>
       <p>Five quiet minutes a day: one short question, an awareness check and one small step, for ninety days.</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HPBDYNX2?tag=awarenessfl07-20" target="_blank" rel="noopener">See the paperback</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HPBDYNX2?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See the paperback</a>
       <a class="btn ghost" href="/journals">All journals</a>
     </aside>
 
@@ -103,13 +107,14 @@
 
     <aside class="box">
       <h2>Start free</h2>
-      <p>Seven quiet questions for the year ahead, to print at home. Free, no strings.</p>
-      <a class="btn ghost" href="/calm-2027">Get the Calm 2027 mini journal</a>
+      <p>The Calm 2027 mini journal: seven quiet questions for the year ahead, to print at home. We send it to your inbox, then one calm letter a week. Leave any time.</p>
+      <a class="btn gold" href="https://awarenessflame-calm-2027.subscribepage.io" target="_blank" rel="noopener">Email me the free journal</a>
+      <a class="btn ghost" href="/calm-2027">Look at it first</a>
     </aside>
     <nav class="more"><h2>Keep reading</h2><ul><li><a href="/guides/how-to-start-a-stillness-journal">How to start a stillness journal, and keep going</a></li><li><a href="/guides/journal-prompts-for-grief">Journal prompts for grief: gentle questions for hard days</a></li><li><a href="/guides/how-to-say-no-without-guilt">How to say no without guilt: a gentle journaling practice</a></li><li><a href="/guides/inner-child-journaling-for-beginners">Inner child journaling for beginners</a></li><li><a href="/guides/five-minute-calm-body-reset">A 5-minute calm body reset you can do anywhere</a></li><li><a href="/guides/stop-overthinking-waiting-for-a-reply">How to stop overthinking while you wait for a reply</a></li><li><a href="/guides/gifts-for-someone-who-is-grieving">Gifts for someone who is grieving</a></li></ul></nav>
   </article>
   <footer>
-    <p><a href="/guides/">Guides</a> · <a href="/what-i-use">What I use</a> · <a href="/journals">Paperback journals</a> · <a href="/calm-2027">Free Calm 2027 journal</a></p>
+    <p><a href="/guides/">Guides</a> · <a href="/what-i-use">What I use</a> · <a href="/journals">Paperback journals</a> · <a href="/calm-2027">Free Calm 2027 journal</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>
     <p>Keep Your Inner Fire Burning. · Awareness Flame</p>
     <p style="margin-top:10px;font-size:12px">The practices here are for everyday calm and reflection. They are not therapy or medical advice.</p>
   </footer>

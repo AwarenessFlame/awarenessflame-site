@@ -24,7 +24,6 @@
   body { background: radial-gradient(ellipse at 50% 0%, #1b2150 0%, var(--night) 60%) fixed, var(--night); color: var(--ivory); font: 17px/1.65 Inter, system-ui, sans-serif; }
   a { color: inherit; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-  nav { padding: 22px 0; }
   nav a { font-family: "Cormorant Garamond", serif; font-size: 22px; color: var(--gold); text-decoration: none; letter-spacing: .04em; }
   header { padding: 30px 0 18px; max-width: 40em; }
   .eyebrow { color: var(--gold-soft); letter-spacing: .22em; text-transform: uppercase; font-size: 13px; }
@@ -52,11 +51,20 @@
   .btn.ghost { border: 1px solid var(--line); color: var(--ivory); }
   .btn.ghost:hover { border-color: var(--gold); }
   footer { font-size: 13px; color: var(--muted); text-align: center; padding: 0 0 40px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  nav .links a { font-family: Inter, system-ui, sans-serif; letter-spacing: 0; margin-left: 20px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav .links a:hover { color: var(--gold); }
+  @media (max-width: 680px) {
+    nav { flex-direction: column; gap: 8px; padding: 16px 0 12px; }
+    nav .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; }
+    nav .links a { margin: 0; padding: 7px 0; }
+  }
+  .foot-links a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/">Awareness Flame</a></nav>
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/guides/">Guides</a><a href="/calm-2027">Free gift</a><a href="/what-i-use">What I use</a></div></nav>
 
   <header>
     <div class="eyebrow">What I use</div>
@@ -313,7 +321,7 @@
     <a class="btn ghost" href="https://payhip.com/auth/register/af6aecca7dac170" target="_blank" rel="noopener">Become an affiliate</a>
   </section>
 
-  <footer>Awareness Flame · Small daily practices to return to yourself</footer>
+  <footer><p class="foot-links" style="font-size:14px;text-align:center"><a href="/guides/">Guides</a> · <a href="/journals">Journals</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>Awareness Flame · Small daily practices to return to yourself</footer>
 </div>
 </body>
 </html>

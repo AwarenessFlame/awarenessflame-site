@@ -56,16 +56,20 @@
   .card:hover { border-color: var(--gold); }
   .card h3 { margin: 0 0 6px; color: var(--gold); }
   .card p { font-size: 15px; color: var(--muted); margin: 0; }
-  .more { margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .more { display: block; margin: 50px 0 20px; border-top: 1px solid var(--line); padding-top: 10px; }
   footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 36px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
   footer a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
-  @media (max-width: 600px) { nav .links a:not(:last-child) { display: none; } }
+  @media (max-width: 600px) {
+    .wrap > nav { flex-direction: column; gap: 8px; padding: 16px 0 12px; }
+    nav .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; }
+    nav .links a { margin: 0; padding: 7px 0; }
+  }
 </style>
 
 </head>
 <body>
 <div class="wrap">
-  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/what-i-use">What I use</a><a href="/guides/">Guides</a></div></nav>
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/guides/">Guides</a><a href="/calm-2027">Free gift</a><a href="/what-i-use">What I use</a></div></nav>
   <article>
     <div class="prose">
       <h1>Guides</h1>
@@ -75,13 +79,14 @@
     <div class="prose">
     <aside class="box">
       <h2>Start free</h2>
-      <p>Seven quiet questions for the year ahead, to print at home. Free, no strings.</p>
-      <a class="btn ghost" href="/calm-2027">Get the Calm 2027 mini journal</a>
+      <p>The Calm 2027 mini journal: seven quiet questions for the year ahead, to print at home. We send it to your inbox, then one calm letter a week. Leave any time.</p>
+      <a class="btn gold" href="https://awarenessflame-calm-2027.subscribepage.io" target="_blank" rel="noopener">Email me the free journal</a>
+      <a class="btn ghost" href="/calm-2027">Look at it first</a>
     </aside>
 </div>
   </article>
   <footer>
-    <p><a href="/guides/">Guides</a> · <a href="/what-i-use">What I use</a> · <a href="/journals">Paperback journals</a> · <a href="/calm-2027">Free Calm 2027 journal</a></p>
+    <p><a href="/guides/">Guides</a> · <a href="/what-i-use">What I use</a> · <a href="/journals">Paperback journals</a> · <a href="/calm-2027">Free Calm 2027 journal</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>
     <p>Keep Your Inner Fire Burning. · Awareness Flame</p>
     <p style="margin-top:10px;font-size:12px">The practices here are for everyday calm and reflection. They are not therapy or medical advice.</p>
   </footer>

@@ -22,7 +22,6 @@
   body { background: radial-gradient(ellipse at 50% 0%, #1b2150 0%, var(--night) 60%) fixed, var(--night); color: var(--ivory); font: 17px/1.65 Inter, system-ui, sans-serif; }
   a { color: inherit; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-  nav { padding: 22px 0; }
   nav a { font-family: "Cormorant Garamond", serif; font-size: 22px; color: var(--gold); text-decoration: none; letter-spacing: .04em; }
   header { padding: 30px 0 8px; max-width: 40em; }
   .eyebrow { color: var(--gold-soft); letter-spacing: .22em; text-transform: uppercase; font-size: 13px; }
@@ -66,11 +65,20 @@
     .soon-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
     .soon-grid h3 { font-size: 20px; }
   }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  nav .links a { font-family: Inter, system-ui, sans-serif; letter-spacing: 0; margin-left: 20px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav .links a:hover { color: var(--gold); }
+  @media (max-width: 680px) {
+    nav { flex-direction: column; gap: 8px; padding: 16px 0 12px; }
+    nav .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; }
+    nav .links a { margin: 0; padding: 7px 0; }
+  }
+  .foot-links a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/">Awareness Flame</a></nav>
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/guides/">Guides</a><a href="/calm-2027">Free gift</a><a href="/what-i-use">What I use</a></div></nav>
 
   <header>
     <div class="eyebrow">The journals</div>
@@ -100,7 +108,7 @@
         <li>Free pages to write and draw</li>
       </ul>
       <p class="meta">Paperback · 183 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HPBDYNX2?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HPBDYNX2?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -116,7 +124,7 @@
         <li>A weekly review, so you see what helps you</li>
       </ul>
       <p class="meta">Paperback · 126 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HVDBSWD2?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HVDBSWD2?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -132,7 +140,7 @@
         <li>A weekly review to rest and choose again</li>
       </ul>
       <p class="meta">Paperback · 126 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HVDFRWFM?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HVDFRWFM?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -148,7 +156,7 @@
         <li>Practice asking for what you need</li>
       </ul>
       <p class="meta">Paperback · 126 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HVKBSXVM?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HVKBSXVM?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -164,7 +172,7 @@
         <li>Skip any prompt that does not feel right today</li>
       </ul>
       <p class="meta">Paperback · 114 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HV4392C7?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HV4392C7?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -180,7 +188,7 @@
         <li>On a difficult day, one word is enough</li>
       </ul>
       <p class="meta">Paperback · 126 pages · 8.5 x 11 in</p>
-      <a class="btn gold" href="https://www.amazon.com/dp/B0HVXZZBNM?tag=awarenessfl07-20" target="_blank" rel="noopener">See it on Amazon</a>
+      <a class="btn gold" href="https://www.amazon.com/dp/B0HVXZZBNM?tag=awarenessfl07-20" target="_blank" rel="noopener sponsored">See it on Amazon</a>
     </div>
   </article>
 
@@ -242,7 +250,7 @@
 
   <p class="note">These journals are for reflection and are not a substitute for professional care. As an Amazon Associate, Awareness Flame earns from qualifying purchases, at no extra cost to you.</p>
 
-  <footer>Awareness Flame · Small daily practices to return to yourself</footer>
+  <footer><p class="foot-links" style="font-size:14px;text-align:center"><a href="/guides/">Guides</a> · <a href="/journals">Journals</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>Awareness Flame · Small daily practices to return to yourself</footer>
 </div>
 </body>
 </html>

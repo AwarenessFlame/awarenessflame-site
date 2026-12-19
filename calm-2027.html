@@ -21,7 +21,6 @@
   body { background: radial-gradient(ellipse at 50% 0%, #1b2150 0%, var(--night) 60%) fixed, var(--night); color: var(--ivory); font: 17px/1.65 Inter, system-ui, sans-serif; }
   a { color: inherit; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-  nav { padding: 22px 0; }
   nav a { font-family: "Cormorant Garamond", serif; font-size: 22px; color: var(--gold); text-decoration: none; letter-spacing: .04em; }
   .gift { display: grid; grid-template-columns: 1fr 1.15fr; gap: 44px; align-items: center; padding: 30px 0 70px; }
   .gift img { width: 100%; max-width: 380px; justify-self: center; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
@@ -39,11 +38,20 @@
   .more h2 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: clamp(30px, 4.5vw, 42px); margin-bottom: 10px; }
   .more p { max-width: 34em; margin: 0 auto 26px; }
   @media (max-width: 760px) { .gift { grid-template-columns: 1fr; gap: 28px; } }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+  nav .links a { font-family: Inter, system-ui, sans-serif; letter-spacing: 0; margin-left: 20px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav .links a:hover { color: var(--gold); }
+  @media (max-width: 680px) {
+    nav { flex-direction: column; gap: 8px; padding: 16px 0 12px; }
+    nav .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; }
+    nav .links a { margin: 0; padding: 7px 0; }
+  }
+  .foot-links a { color: var(--gold-soft); text-decoration: none; margin: 0 8px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/">Awareness Flame</a></nav>
+  <nav><a class="brand" href="/">Awareness Flame</a><div class="links"><a href="/journals">Journals</a><a href="/guides/">Guides</a><a href="/calm-2027">Free gift</a><a href="/what-i-use">What I use</a></div></nav>
   <main class="gift">
     <img src="img/calm-2027.webp" alt="Cover of the Calm 2027 mini journal" width="560" height="792">
     <div>
@@ -55,9 +63,9 @@
         <li>A "My word for 2027" page</li>
         <li>11 pages, printable at home</li>
       </ul>
-      <a class="btn gold" href="files/Calm-2027-Free-Mini-Journal-A4.pdf" download>Download A4 PDF</a>
-      <a class="btn ghost" href="files/Calm-2027-Free-Mini-Journal-Letter.pdf" download>US Letter PDF</a>
-      <p style="font-size:15px;margin-top:8px">Prefer it by email? <a href="https://awarenessflame-calm-2027.subscribepage.io" target="_blank" rel="noopener" style="color:var(--gold)">Send it to my inbox</a> · or <a href="https://payhip.com/b/TuYz9" target="_blank" rel="noopener" style="color:var(--gold)">get it via our shop</a>.</p>
+      <a class="btn gold" href="https://awarenessflame-calm-2027.subscribepage.io" target="_blank" rel="noopener">Email me the free journal</a>
+      <p style="font-size:15px">You get the journal in your inbox, then one calm letter a week. Leave any time with one click.</p>
+      <p style="font-size:15px;margin:0">Rather not share your email? Download it here: <a href="files/Calm-2027-Free-Mini-Journal-A4.pdf" download style="color:var(--gold)">A4</a> · <a href="files/Calm-2027-Free-Mini-Journal-Letter.pdf" download style="color:var(--gold)">US Letter</a></p>
     </div>
   </main>
   <section class="more">
@@ -66,6 +74,7 @@
     <a class="btn gold" href="https://www.etsy.com/listing/4629847160" target="_blank" rel="noopener">See the 2027 Reset Journal</a>
     <a class="btn ghost" href="/">Back to Awareness Flame</a>
   </section>
+  <footer><p class="foot-links" style="font-size:14px;text-align:center"><a href="/guides/">Guides</a> · <a href="/journals">Journals</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p></footer>
 </div>
 </body>
 </html>
