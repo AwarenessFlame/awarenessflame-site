@@ -13,7 +13,7 @@
 
   // One clear event per click to a shop or the email form, so clicks per book are easy to read.
   var SHOPS = [["amazon.", "amazon"], ["etsy.com", "etsy"], ["payhip.com", "payhip"], ["myspreadshop", "spreadshop"], ["subscribepage.io", "email_form"]];
-  var BOOKS = { B0HPBDYNX2: "90-Day Stillness", B0HVDBSWD2: "Calm Body", B0HVDFRWFM: "The Gentle No", B0HVKBSXVM: "Steady Within", B0HV4392C7: "Inner Child", B0HVXZZBNM: "What Stays", B0HWNRC1H7: "The Slow Return" };
+  var BOOKS = { B0HPBDYNX2: "90-Day Stillness", B0HVDBSWD2: "Calm Body", B0HVDFRWFM: "The Gentle No", B0HVKBSXVM: "Steady Within", B0HV4392C7: "Inner Child", B0HVXZZBNM: "What Stays", B0HWNRC1H7: "The Slow Return", B0HWZRF72N: "After the Ending", B0HWZGK376: "Clear Days" };
   function track(e) {
     if (e.type === "auxclick" && e.button !== 1) return;
     var a = e.target.closest && e.target.closest("a[href]");
