@@ -48,6 +48,20 @@
   article p a, article li a { color: var(--gold); }
 </style>
 <script src="/js/stats.js" defer></script>
+<script>
+/* A shared link where # or ? got encoded (journals%23calm-body) lands here: send it to the real page. */
+(function () {
+  var p = location.pathname;
+  if (/%23|%3f/i.test(p)) {
+    try {
+      var d = decodeURIComponent(p), i = d.indexOf('#');
+      var path = i < 0 ? d : d.slice(0, i), frag = i < 0 ? '' : d.slice(i), q = location.search;
+      if (q && path.indexOf('?') > -1) q = '&' + q.slice(1);
+      location.replace(path + q + frag);
+    } catch (e) {}
+  }
+})();
+</script>
 </head>
 <body>
 <div class="wrap">
