@@ -97,7 +97,7 @@ document.querySelectorAll('form.signup').forEach(function (f) {
       .then(function (r) { return r.json(); })
       .then(function (d) {
         if (d && d.success) {
-          msg.textContent = 'Thank you. Please check your inbox and confirm your email, then the pages are on their way.';
+          msg.innerHTML = 'Thank you. Your pages are ready: <a href="/files/samples/awareness-flame-free-pages-' + f.dataset.journal + '.pdf" download style="color:var(--gold)">download the free pages (PDF)</a>. Please also confirm your email in your inbox.';
           f.style.display = 'none';
           if (window.posthog) posthog.capture('signup', { journal: f.dataset.journal });
         } else { msg.textContent = 'That did not work. Please check your email address.'; }
